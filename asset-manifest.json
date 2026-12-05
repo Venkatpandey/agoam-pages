@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "appVersion": "1.0.0",
-  "hash": "eb2b3ae6c40b3a1258c1f98d8f535b05ddd43fc25f431e99a2b66aad897e4810",
-  "totalBytes": 1190114,
+  "hash": "ee3fc0642545df307d1ee51da726533e5d043e07658738a93cc32a27ad369893",
+  "totalBytes": 1190527,
   "files": [
     {
       "path": "/.vite/manifest.json",
       "bytes": 9104,
-      "sha256": "91997365b261532a4fe96a87e7e5c70c99bd2c75871916dee336611f36121125"
+      "sha256": "84131edb2bb4901793bee5bf92ad0979a279b73c3c6933fedea2b553161293c8"
     },
     {
       "path": "/assets/.gitkeep",
@@ -100,9 +100,9 @@
       "sha256": "433b98d2535305c865026b601b89ca327f777498cc2b96011a4def1d25a2236a"
     },
     {
-      "path": "/assets/gameplaySmoke-BwGP4hvy.js",
-      "bytes": 9824,
-      "sha256": "932c9179060c6a0d57781af9fef92bc182cd1b9a80308a85f221049f4d93d2dd"
+      "path": "/assets/gameplaySmoke-Db4cTpWW.js",
+      "bytes": 10237,
+      "sha256": "59da0f40642094d969407df5d6112246ffa65425223545bb40fd3d3c41c876d4"
     },
     {
       "path": "/assets/GCManagedHash-DJbpBLLO.js",
@@ -207,7 +207,7 @@
     {
       "path": "/gameplay-smoke.html",
       "bytes": 600,
-      "sha256": "a4ebb227cf60c8eca2ec879f1665152a821aa983ea34f8befc2f266b5050e3b3"
+      "sha256": "39031fc54c596ac24a4135aaf153db6957a25c92face51e4c8ff276b25f0f2e4"
     },
     {
       "path": "/index.html",
