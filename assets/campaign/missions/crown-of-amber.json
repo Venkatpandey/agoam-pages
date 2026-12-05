@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "crown-of-amber",
+  "index": 3,
+  "name": "Crown of Amber",
+  "briefing": "The raider king waits in a stone citadel. Survive the counterattack and take the crown.",
+  "map": {
+    "seed": 99721,
+    "width": 128,
+    "height": 128,
+    "clearings": [
+      { "x": 24, "y": 60, "radius": 10, "terrain": "GRASS", "elevation": 0 },
+      { "x": 99, "y": 68, "radius": 13, "terrain": "DIRT", "elevation": 1 },
+      { "x": 60, "y": 64, "radius": 17, "terrain": "GRASS", "elevation": 0 },
+      { "x": 79, "y": 49, "radius": 9, "terrain": "SAND", "elevation": 0 },
+      { "x": 39, "y": 62, "radius": 10, "terrain": "GRASS", "elevation": 0 },
+      { "x": 82, "y": 66, "radius": 9, "terrain": "GRASS", "elevation": 1 }
+    ]
+  },
+  "players": [
+    {
+      "team": 0,
+      "name": "Amber Court",
+      "townCenter": { "x": 24, "y": 60 },
+      "villagers": 4,
+      "stockpiles": [1100, 950, 600, 450],
+      "units": [
+        { "kind": "SPEARMAN", "x": 32, "y": 58 },
+        { "kind": "SPEARMAN", "x": 31, "y": 61 },
+        { "kind": "SPEARMAN", "x": 31, "y": 65 },
+        { "kind": "ARCHER", "x": 32, "y": 62 },
+        { "kind": "ARCHER", "x": 35, "y": 64 },
+        { "kind": "CAVALRY", "x": 33, "y": 68 },
+        { "kind": "CAVALRY", "x": 36, "y": 60 },
+        { "kind": "CAVALRY", "x": 37, "y": 70 }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Crown Guard",
+      "townCenter": { "x": 99, "y": 68 },
+      "villagers": 0,
+      "stockpiles": [1200, 1000, 700, 600],
+      "units": [{ "kind": "SPEARMAN", "x": 91, "y": 64 }]
+    }
+  ],
+  "resources": [
+    { "kind": "WOOD", "x": 17, "y": 52, "amount": 700 },
+    { "kind": "WOOD", "x": 18, "y": 52, "amount": 760 },
+    { "kind": "FOOD", "x": 17, "y": 68, "amount": 720 },
+    { "kind": "GOLD", "x": 31, "y": 50, "amount": 650 },
+    { "kind": "STONE", "x": 31, "y": 70, "amount": 680 },
+    { "kind": "WOOD", "x": 52, "y": 54, "amount": 680 },
+    { "kind": "FOOD", "x": 52, "y": 74, "amount": 680 },
+    { "kind": "WOOD", "x": 92, "y": 56, "amount": 720 },
+    { "kind": "FOOD", "x": 106, "y": 57, "amount": 720 },
+    { "kind": "GOLD", "x": 107, "y": 78, "amount": 680 },
+    { "kind": "STONE", "x": 90, "y": 80, "amount": 740 },
+    { "kind": "GOLD", "x": 74, "y": 40, "amount": 700 }
+  ],
+  "diplomacy": [{ "a": 0, "b": 1, "relation": "ENEMY" }],
+  "objectives": [
+    { "id": "survive-wave", "text": "Survive the Crown Guard counterattack" },
+    { "id": "take-crown", "text": "Destroy the Crown Guard citadel" }
+  ],
+  "triggers": [
+    {
+      "id": "counterattack",
+      "once": true,
+      "condition": { "type": "timer", "afterTicks": 300 },
+      "actions": [
+        { "type": "spawn", "team": 1, "kind": "CAVALRY", "x": 79, "y": 49, "count": 1 },
+        { "type": "spawn", "team": 1, "kind": "ARCHER", "x": 77, "y": 52, "count": 1 },
+        {
+          "type": "dialogue",
+          "speaker": "Crown Herald",
+          "text": "The Amber pretender has reached our road. Ride them down."
+        },
+        { "type": "reveal", "area": { "x": 72, "y": 40, "width": 36, "height": 40 } }
+      ]
+    },
+    {
+      "id": "wave-broken",
+      "once": true,
+      "condition": { "type": "timer", "afterTicks": 420 },
+      "actions": [
+        { "type": "objective-complete", "objectiveId": "survive-wave" },
+        {
+          "type": "dialogue",
+          "speaker": "Marshal Rook",
+          "text": "Their charge is spent. Take the gate before they can mount another."
+        }
+      ]
+    },
+    {
+      "id": "citadel-cracking",
+      "once": true,
+      "condition": {
+        "type": "building-health-below",
+        "team": 1,
+        "kind": "TOWN_CENTER",
+        "ratio": 0.45
+      },
+      "actions": [
+        {
+          "type": "dialogue",
+          "speaker": "Crown Herald",
+          "text": "Hold the hall. The king still wears the amber."
+        }
+      ]
+    },
+    {
+      "id": "crown-taken",
+      "once": true,
+      "condition": { "type": "building-destroyed", "team": 1, "kind": "TOWN_CENTER" },
+      "actions": [
+        { "type": "objective-complete", "objectiveId": "take-crown" },
+        {
+          "type": "dialogue",
+          "speaker": "Marshal Rook",
+          "text": "The crown is ours. The frontier will remember this dawn."
+        }
+      ]
+    }
+  ]
+}

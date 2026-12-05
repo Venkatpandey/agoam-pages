@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "first-light",
+  "index": 1,
+  "name": "First Light",
+  "briefing": "Secure the Amber Reach. Break the raider camp before its warband can organize.",
+  "map": {
+    "seed": 65581,
+    "width": 128,
+    "height": 128,
+    "clearings": [
+      { "x": 30, "y": 64, "radius": 10, "terrain": "GRASS", "elevation": 0 },
+      { "x": 94, "y": 64, "radius": 10, "terrain": "DIRT", "elevation": 0 },
+      { "x": 62, "y": 64, "radius": 14, "terrain": "GRASS", "elevation": 0 }
+    ]
+  },
+  "players": [
+    {
+      "team": 0,
+      "name": "Amber Court",
+      "townCenter": { "x": 30, "y": 64 },
+      "villagers": 4,
+      "stockpiles": [700, 600, 250, 200],
+      "units": [
+        { "kind": "SPEARMAN", "x": 37, "y": 64 },
+        { "kind": "SPEARMAN", "x": 36, "y": 62 },
+        { "kind": "SPEARMAN", "x": 38, "y": 68 },
+        { "kind": "SPEARMAN", "x": 36, "y": 68 },
+        { "kind": "ARCHER", "x": 38, "y": 66 },
+        { "kind": "ARCHER", "x": 34, "y": 66 }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "Ashen Raiders",
+      "townCenter": { "x": 94, "y": 64 },
+      "villagers": 1,
+      "stockpiles": [400, 250, 100, 100],
+      "units": []
+    }
+  ],
+  "resources": [
+    { "kind": "WOOD", "x": 24, "y": 55, "amount": 420 },
+    { "kind": "WOOD", "x": 25, "y": 55, "amount": 460 },
+    { "kind": "FOOD", "x": 24, "y": 73, "amount": 440 },
+    { "kind": "FOOD", "x": 25, "y": 73, "amount": 480 },
+    { "kind": "GOLD", "x": 36, "y": 54, "amount": 360 },
+    { "kind": "STONE", "x": 36, "y": 74, "amount": 380 },
+    { "kind": "WOOD", "x": 88, "y": 55, "amount": 460 },
+    { "kind": "GOLD", "x": 88, "y": 73, "amount": 400 },
+    { "kind": "FOOD", "x": 100, "y": 55, "amount": 420 },
+    { "kind": "STONE", "x": 100, "y": 73, "amount": 440 }
+  ],
+  "diplomacy": [{ "a": 0, "b": 1, "relation": "ENEMY" }],
+  "objectives": [
+    { "id": "break-camp", "text": "Destroy the Ashen town center" },
+    { "id": "hold-line", "text": "Keep the Amber town center standing", "required": false }
+  ],
+  "triggers": [
+    {
+      "id": "opening-signal",
+      "once": true,
+      "condition": { "type": "timer", "afterTicks": 30 },
+      "actions": [
+        {
+          "type": "dialogue",
+          "speaker": "Marshal Rook",
+          "text": "Scouts found the raider hall. Push east and leave no siege engines behind."
+        },
+        {
+          "type": "reveal",
+          "area": { "x": 86, "y": 55, "width": 18, "height": 18 }
+        }
+      ]
+    },
+    {
+      "id": "raider-reinforcements",
+      "once": true,
+      "condition": {
+        "type": "unit-in-area",
+        "team": 0,
+        "area": { "x": 76, "y": 54, "width": 22, "height": 22 }
+      },
+      "actions": [
+        { "type": "spawn", "team": 1, "kind": "SPEARMAN", "x": 91, "y": 59, "count": 3 },
+        {
+          "type": "dialogue",
+          "speaker": "Ashen Captain",
+          "text": "You walked into the open. Form the shield line."
+        }
+      ]
+    },
+    {
+      "id": "camp-broken",
+      "once": true,
+      "condition": { "type": "building-destroyed", "team": 1, "kind": "TOWN_CENTER" },
+      "actions": [
+        { "type": "objective-complete", "objectiveId": "break-camp" },
+        { "type": "objective-complete", "objectiveId": "hold-line" },
+        {
+          "type": "dialogue",
+          "speaker": "Marshal Rook",
+          "text": "The first light belongs to us. Move before the ash settles."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "river-of-ash",
+  "index": 2,
+  "name": "River of Ash",
+  "briefing": "The raiders fortified the river crossing. Build an army and break the western bridgehead.",
+  "map": {
+    "seed": 82841,
+    "width": 128,
+    "height": 128,
+    "clearings": [
+      { "x": 27, "y": 71, "radius": 10, "terrain": "GRASS", "elevation": 0 },
+      { "x": 96, "y": 56, "radius": 11, "terrain": "DIRT", "elevation": 0 },
+      { "x": 56, "y": 84, "radius": 12, "terrain": "GRASS", "elevation": 0 },
+      { "x": 82, "y": 48, "radius": 9, "terrain": "SAND", "elevation": 0 },
+      { "x": 41, "y": 72, "radius": 10, "terrain": "GRASS", "elevation": 0 },
+      { "x": 66, "y": 70, "radius": 20, "terrain": "GRASS", "elevation": 0 }
+    ]
+  },
+  "players": [
+    {
+      "team": 0,
+      "name": "Amber Court",
+      "townCenter": { "x": 27, "y": 71 },
+      "villagers": 4,
+      "stockpiles": [850, 750, 400, 300],
+      "units": [
+        { "kind": "SPEARMAN", "x": 35, "y": 71 },
+        { "kind": "SPEARMAN", "x": 34, "y": 68 },
+        { "kind": "SPEARMAN", "x": 34, "y": 74 },
+        { "kind": "ARCHER", "x": 35, "y": 66 },
+        { "kind": "ARCHER", "x": 35, "y": 76 },
+        { "kind": "CAVALRY", "x": 37, "y": 71 }
+      ]
+    },
+    {
+      "team": 1,
+      "name": "River Wardens",
+      "townCenter": { "x": 96, "y": 56 },
+      "villagers": 0,
+      "stockpiles": [800, 600, 300, 300],
+      "units": [{ "kind": "SPEARMAN", "x": 89, "y": 58 }, { "kind": "ARCHER", "x": 90, "y": 61 }]
+    }
+  ],
+  "resources": [
+    { "kind": "WOOD", "x": 20, "y": 62, "amount": 560 },
+    { "kind": "WOOD", "x": 21, "y": 62, "amount": 520 },
+    { "kind": "FOOD", "x": 20, "y": 80, "amount": 520 },
+    { "kind": "GOLD", "x": 34, "y": 61, "amount": 460 },
+    { "kind": "STONE", "x": 34, "y": 81, "amount": 480 },
+    { "kind": "GOLD", "x": 48, "y": 79, "amount": 440 },
+    { "kind": "WOOD", "x": 89, "y": 48, "amount": 540 },
+    { "kind": "FOOD", "x": 101, "y": 48, "amount": 520 },
+    { "kind": "GOLD", "x": 103, "y": 64, "amount": 480 },
+    { "kind": "STONE", "x": 88, "y": 68, "amount": 520 },
+    { "kind": "WOOD", "x": 70, "y": 44, "amount": 500 },
+    { "kind": "FOOD", "x": 67, "y": 88, "amount": 500 }
+  ],
+  "diplomacy": [{ "a": 0, "b": 1, "relation": "ENEMY" }],
+  "objectives": [
+    { "id": "supply-army", "text": "Stockpile 650 wood for the siege" },
+    { "id": "break-bridgehead", "text": "Destroy the River Warden town center" }
+  ],
+  "triggers": [
+    {
+      "id": "supply-check",
+      "once": true,
+      "condition": { "type": "resource-at-least", "team": 0, "resource": "WOOD", "amount": 650 },
+      "actions": [
+        { "type": "objective-complete", "objectiveId": "supply-army" },
+        {
+          "type": "dialogue",
+          "speaker": "Quartermaster Vale",
+          "text": "The timber train is ready. Spend it on soldiers, not another storehouse."
+        }
+      ]
+    },
+    {
+      "id": "scout-crossing",
+      "once": true,
+      "condition": {
+        "type": "unit-in-area",
+        "team": 0,
+        "area": { "x": 52, "y": 42, "width": 21, "height": 30 }
+      },
+      "actions": [
+        {
+          "type": "dialogue",
+          "speaker": "Scout Iona",
+          "text": "Their archers hold the high bank. Close the distance before they loose."
+        },
+        { "type": "reveal", "area": { "x": 83, "y": 43, "width": 25, "height": 29 } }
+      ]
+    },
+    {
+      "id": "bridgehead-falls",
+      "once": true,
+      "condition": { "type": "building-destroyed", "team": 1, "kind": "TOWN_CENTER" },
+      "actions": [
+        { "type": "objective-complete", "objectiveId": "break-bridgehead" },
+        {
+          "type": "dialogue",
+          "speaker": "Marshal Rook",
+          "text": "The ford is open. The last raider court lies north of the smoke."
+        }
+      ]
+    }
+  ]
+}

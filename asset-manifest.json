@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "1.0.0",
+  "hash": "eb2b3ae6c40b3a1258c1f98d8f535b05ddd43fc25f431e99a2b66aad897e4810",
+  "totalBytes": 1190114,
+  "files": [
+    {
+      "path": "/.vite/manifest.json",
+      "bytes": 9104,
+      "sha256": "91997365b261532a4fe96a87e7e5c70c99bd2c75871916dee336611f36121125"
+    },
+    {
+      "path": "/assets/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/assets/atlases/units/manifest.json",
+      "bytes": 30343,
+      "sha256": "6e68dff27bf734eda7999ba622738628c9659b1391b5d269df374046703464d1"
+    },
+    {
+      "path": "/assets/atlases/units/units-mask.png",
+      "bytes": 37763,
+      "sha256": "825b4bf55d2ce36dcbbf879d3ebc391033ecf34068f460d41ef266fa136c03bc"
+    },
+    {
+      "path": "/assets/atlases/units/units.png",
+      "bytes": 45536,
+      "sha256": "a32ee63404b3597ce33269b164851934ccbfc1dc538e76525ef65df07c53dd49"
+    },
+    {
+      "path": "/assets/benchmark-DgUdtNVm.js",
+      "bytes": 2594,
+      "sha256": "779ae7490c723e14f94079f3a9f5ded4620d84f99298950ba7e56e502fb1f3a2"
+    },
+    {
+      "path": "/assets/BitmapFont-V1rTUIEW.js",
+      "bytes": 33436,
+      "sha256": "bb698ce8a3623edaf636a84e5622ca63a0bc9b93dad74cddc596e7577e01ea91"
+    },
+    {
+      "path": "/assets/browserAll-FVAs-8sH.js",
+      "bytes": 43569,
+      "sha256": "0c2f1af0164574555979c8c993fd27d38460a1676087c485259db96a07cf432b"
+    },
+    {
+      "path": "/assets/Cache-eEtC4mB2.js",
+      "bytes": 1098,
+      "sha256": "9765f0792552161db86ca7a6d9e321fabe5542d8f3afd069ecd093f48d373b36"
+    },
+    {
+      "path": "/assets/campaign/index.json",
+      "bytes": 384,
+      "sha256": "019617d563d5add0059be5e22c5fa7fb6b09102a9d48e49ffc3f09776a07403b"
+    },
+    {
+      "path": "/assets/campaign/missions/crown-of-amber.json",
+      "bytes": 4307,
+      "sha256": "92b0c71f78d7eb04d00747d08307c4f15efe77280e650e82ac029fb42570be11"
+    },
+    {
+      "path": "/assets/campaign/missions/first-light.json",
+      "bytes": 3467,
+      "sha256": "beffd80b920c463cceea081bfb8c01be7fedb0b7ea28efc84ed1c46c17c836ae"
+    },
+    {
+      "path": "/assets/campaign/missions/river-of-ash.json",
+      "bytes": 3854,
+      "sha256": "b75b0369c6d15a15a00304824bf9da64f9056150c37c3fb840cb9969613bb7c3"
+    },
+    {
+      "path": "/assets/CanvasPool-CZCv0-y9.js",
+      "bytes": 1849,
+      "sha256": "a048346f4b15fb8b174150f7b3eb62f9d891a781e16a5baa9cd6352f90ba1aaf"
+    },
+    {
+      "path": "/assets/CanvasRenderer-CKl-WVA5.js",
+      "bytes": 17651,
+      "sha256": "f22451e5e58d4fcbd203bca95907bc700f65c1714fb286e834cc18109dcf58a2"
+    },
+    {
+      "path": "/assets/canvasUtils-DZfMC95c.js",
+      "bytes": 5863,
+      "sha256": "1b7ca5c1c11f2a95ec6ba88f48886a88fa1cba8ca93167d582c8d08d72fb0847"
+    },
+    {
+      "path": "/assets/colorToUniform-B7i6i7BR.js",
+      "bytes": 5755,
+      "sha256": "4874dffd44bf5bc465525d7551b77a366c9fef91c9f60122350909e1047a223e"
+    },
+    {
+      "path": "/assets/Filter-CzLmI2sf.js",
+      "bytes": 42276,
+      "sha256": "4bceb407c3b65da9053c7d6713165bce00b8ca6f9eba2b159a96d45efa556261"
+    },
+    {
+      "path": "/assets/game-renderer-Cl1mjryS.js",
+      "bytes": 125573,
+      "sha256": "433b98d2535305c865026b601b89ca327f777498cc2b96011a4def1d25a2236a"
+    },
+    {
+      "path": "/assets/gameplaySmoke-BwGP4hvy.js",
+      "bytes": 9824,
+      "sha256": "932c9179060c6a0d57781af9fef92bc182cd1b9a80308a85f221049f4d93d2dd"
+    },
+    {
+      "path": "/assets/GCManagedHash-DJbpBLLO.js",
+      "bytes": 19311,
+      "sha256": "66e6a748154bb07ce3a85873514c65c06ea3a51c7707e76dc230ebdfe39f1dff"
+    },
+    {
+      "path": "/assets/Geometry-J2dnOqNL.js",
+      "bytes": 72634,
+      "sha256": "81f3bab3ee689336e0f228cbf734631d8ed2b61eee79924ca77e1549456de819"
+    },
+    {
+      "path": "/assets/getTexelRangeRects-Dp30XaBa.js",
+      "bytes": 11442,
+      "sha256": "2bbab82455918b445fd5d3575873681ddce2b68d2080fbad5c3aa274c0e35e14"
+    },
+    {
+      "path": "/assets/getTextureBatchBindGroup-CqQTun1J.js",
+      "bytes": 342,
+      "sha256": "8550e620650988ff664d95b5ccce6a7ca1d0f31525c9feedda5a1efb4f5298e2"
+    },
+    {
+      "path": "/assets/Graphics-CapAqehn.js",
+      "bytes": 9816,
+      "sha256": "d06b9de9c8ac5f7489a24248a7bc7db563fac6f0f99ba7c652418834b6caf581"
+    },
+    {
+      "path": "/assets/GraphicsContext-C9CmH0rQ.js",
+      "bytes": 62241,
+      "sha256": "ec622ac04e9a1b41c7b83450a366bc921e75671dc853e396e98a70d11565e14f"
+    },
+    {
+      "path": "/assets/ImageSource-DgxhwzF8.js",
+      "bytes": 375,
+      "sha256": "166f2679df271e9fdbca9ef69b81536de865a6320e3d7b5a9d10393265cd28fc"
+    },
+    {
+      "path": "/assets/init-CdAWC5vg.js",
+      "bytes": 15809,
+      "sha256": "26d0c5439484e1d4bb27299f1fb530ad64f77604273b45af3a756717e0386853"
+    },
+    {
+      "path": "/assets/init-DsjMk8dA.js",
+      "bytes": 23760,
+      "sha256": "c67804198ad00b50888df7e3498b222bda76befc0ed17cafb1fe3a0a4d0e7a04"
+    },
+    {
+      "path": "/assets/main-BbBbBe33.js",
+      "bytes": 243639,
+      "sha256": "befe83f69c1a1a7b618137c63d59808fd17e0289d1c2ee9cfd1f252390f14f51"
+    },
+    {
+      "path": "/assets/main-t2R1paeN.css",
+      "bytes": 16138,
+      "sha256": "0dc09f4df95096c1e8288ae75c874756345bfa479b9bf15ad0452462f861eb2a"
+    },
+    {
+      "path": "/assets/pathfinding-worker-D61pZzxw.js",
+      "bytes": 6336,
+      "sha256": "4194f0b791d766ae0a62692183e4a7ffda77e152ab19504d0cce74c043d9acb2"
+    },
+    {
+      "path": "/assets/RenderTargetSystem-Dp7egJpz.js",
+      "bytes": 54321,
+      "sha256": "0094a7f0e84047fc161e2395423424fc7e0c2b06d6c9fbf69cd738e6ac46dfc9"
+    },
+    {
+      "path": "/assets/rolldown-runtime-Dl_DZoUm.js",
+      "bytes": 590,
+      "sha256": "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89"
+    },
+    {
+      "path": "/assets/scenario-simulation-CQcR6iOO.js",
+      "bytes": 7256,
+      "sha256": "1bfc1eb9dcf0280f8c04804c54f4125fb4a2e71cc9d65fa8f458b23c64e9bd05"
+    },
+    {
+      "path": "/assets/simulation-DIPqEMS0.js",
+      "bytes": 80339,
+      "sha256": "ea86150e80bd79840b918f0cd1a2169bc0d51e14d8e141516ddecdc39de0dff4"
+    },
+    {
+      "path": "/assets/WebGLRenderer-Dn-dUiYb.js",
+      "bytes": 76016,
+      "sha256": "61967f35928a1ede98c930feb2f3d0a1398ea6bee8cd8f82fffd33e18542e6f6"
+    },
+    {
+      "path": "/assets/WebGPURenderer-D6E5tQ4F.js",
+      "bytes": 60802,
+      "sha256": "620c5f23ac16c83d5820cb29c60dff002c39dff0d534099690f2ad211fdd756c"
+    },
+    {
+      "path": "/assets/webworkerAll-CKba4nt2.js",
+      "bytes": 54,
+      "sha256": "e29f5c7fc5dc066aed6744b4b875834455618ab9f5a138dd4cd7a46a1af77f9d"
+    },
+    {
+      "path": "/benchmark.html",
+      "bytes": 1731,
+      "sha256": "4c2707992e023eb357d74feec590ef4bd43cc1a9583d8310e79b463fa2ba579c"
+    },
+    {
+      "path": "/gameplay-smoke.html",
+      "bytes": 600,
+      "sha256": "a4ebb227cf60c8eca2ec879f1665152a821aa983ea34f8befc2f266b5050e3b3"
+    },
+    {
+      "path": "/index.html",
+      "bytes": 2316,
+      "sha256": "3c913acf3ef440a16ea716c5189b47a30bd81e78628bd26ca8943a9babbd904e"
+    }
+  ]
+}

@@ -1,0 +1,1721 @@
+{
+  "atlas": "units.png",
+  "atlasHeight": 5120,
+  "atlasWidth": 1024,
+  "cellHeight": 128,
+  "cellWidth": 128,
+  "clips": [
+    {
+      "columns": 8,
+      "frames": 4,
+      "name": "idle"
+    },
+    {
+      "columns": 8,
+      "frames": 8,
+      "name": "walk"
+    },
+    {
+      "columns": 8,
+      "frames": 6,
+      "name": "attack"
+    },
+    {
+      "columns": 8,
+      "frames": 6,
+      "name": "gather"
+    },
+    {
+      "columns": 8,
+      "frames": 6,
+      "name": "die"
+    }
+  ],
+  "directions": ["S", "SW", "W", "NW", "N", "NE", "E", "SE"],
+  "frames": [
+    {
+      "clip": "idle",
+      "direction": "S",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 0
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 0
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "S",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 128
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "S",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 256
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 256
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 256
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 256
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 256
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 256
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "S",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 384
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "S",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 512
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 512
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 512
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 512
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 512
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 512
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "SW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 640
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 640
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 640
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 640
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "SW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 768
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 768
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "SW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 896
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 896
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 896
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 896
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 896
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 896
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "SW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1024
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1024
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1024
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1024
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1024
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1024
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "SW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1152
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1152
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1152
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1152
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1152
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1152
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "W",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1280
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1280
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1280
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1280
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "W",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 1408
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 1408
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "W",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1536
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1536
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1536
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1536
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1536
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1536
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "W",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1664
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1664
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1664
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1664
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1664
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1664
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "W",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1792
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1792
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1792
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1792
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 1792
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 1792
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "NW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 1920
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 1920
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 1920
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 1920
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "NW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 2048
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 2048
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "NW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2176
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2176
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2176
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2176
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2176
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2176
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "NW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2304
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2304
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2304
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2304
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2304
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2304
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "NW",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2432
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2432
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2432
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2432
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2432
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2432
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "N",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2560
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2560
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2560
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2560
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "N",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 2688
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 2688
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "N",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2816
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2816
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2816
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2816
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2816
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2816
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "N",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 2944
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 2944
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 2944
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 2944
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 2944
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 2944
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "N",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3072
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3072
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3072
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3072
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3072
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3072
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "NE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3200
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3200
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3200
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3200
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "NE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 3328
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 3328
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "NE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3456
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3456
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3456
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3456
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3456
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3456
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "NE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3584
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3584
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3584
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3584
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3584
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3584
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "NE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3712
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3712
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3712
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3712
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3712
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3712
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "E",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3840
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3840
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3840
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3840
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "E",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 3968
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 3968
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "E",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4096
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4096
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4096
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4096
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4096
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4096
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "E",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4224
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4224
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4224
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4224
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4224
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4224
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "E",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4352
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4352
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4352
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4352
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4352
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4352
+        }
+      ]
+    },
+    {
+      "clip": "idle",
+      "direction": "SE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4480
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4480
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4480
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4480
+        }
+      ]
+    },
+    {
+      "clip": "walk",
+      "direction": "SE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 768,
+          "y": 4608
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 896,
+          "y": 4608
+        }
+      ]
+    },
+    {
+      "clip": "attack",
+      "direction": "SE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4736
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4736
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4736
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4736
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4736
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4736
+        }
+      ]
+    },
+    {
+      "clip": "gather",
+      "direction": "SE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4864
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4864
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4864
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4864
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4864
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4864
+        }
+      ]
+    },
+    {
+      "clip": "die",
+      "direction": "SE",
+      "frames": [
+        {
+          "height": 128,
+          "width": 128,
+          "x": 0,
+          "y": 4992
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 128,
+          "y": 4992
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 256,
+          "y": 4992
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 384,
+          "y": 4992
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 512,
+          "y": 4992
+        },
+        {
+          "height": 128,
+          "width": 128,
+          "x": 640,
+          "y": 4992
+        }
+      ]
+    }
+  ],
+  "mask": "units-mask.png",
+  "maskChannel": "alpha",
+  "memoryBytes": 41943040,
+  "version": 1
+}

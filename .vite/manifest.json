@@ -1,0 +1,293 @@
+{
+  "_Cache-eEtC4mB2.js": {
+    "file": "assets/Cache-eEtC4mB2.js",
+    "name": "Cache",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_CanvasPool-CZCv0-y9.js": {
+    "file": "assets/CanvasPool-CZCv0-y9.js",
+    "name": "CanvasPool",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_Filter-CzLmI2sf.js": {
+    "file": "assets/Filter-CzLmI2sf.js",
+    "name": "Filter",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_GCManagedHash-DJbpBLLO.js": {
+    "file": "assets/GCManagedHash-DJbpBLLO.js",
+    "name": "GCManagedHash",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_Geometry-J2dnOqNL.js": {
+    "file": "assets/Geometry-J2dnOqNL.js",
+    "name": "Geometry",
+    "imports": [
+      "_rolldown-runtime-Dl_DZoUm.js"
+    ]
+  },
+  "_Graphics-CapAqehn.js": {
+    "file": "assets/Graphics-CapAqehn.js",
+    "name": "Graphics",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js",
+      "_GraphicsContext-C9CmH0rQ.js",
+      "_GCManagedHash-DJbpBLLO.js",
+      "_colorToUniform-B7i6i7BR.js"
+    ]
+  },
+  "_GraphicsContext-C9CmH0rQ.js": {
+    "file": "assets/GraphicsContext-C9CmH0rQ.js",
+    "name": "GraphicsContext",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_GCManagedHash-DJbpBLLO.js",
+      "_getTextureBatchBindGroup-CqQTun1J.js",
+      "_ImageSource-DgxhwzF8.js"
+    ]
+  },
+  "_ImageSource-DgxhwzF8.js": {
+    "file": "assets/ImageSource-DgxhwzF8.js",
+    "name": "ImageSource",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_RenderTargetSystem-Dp7egJpz.js": {
+    "file": "assets/RenderTargetSystem-Dp7egJpz.js",
+    "name": "RenderTargetSystem",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js",
+      "_colorToUniform-B7i6i7BR.js",
+      "_GCManagedHash-DJbpBLLO.js",
+      "_CanvasPool-CZCv0-y9.js"
+    ]
+  },
+  "_canvasUtils-DZfMC95c.js": {
+    "file": "assets/canvasUtils-DZfMC95c.js",
+    "name": "canvasUtils",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_colorToUniform-B7i6i7BR.js": {
+    "file": "assets/colorToUniform-B7i6i7BR.js",
+    "name": "colorToUniform",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js"
+    ]
+  },
+  "_game-renderer-Cl1mjryS.js": {
+    "file": "assets/game-renderer-Cl1mjryS.js",
+    "name": "game-renderer",
+    "imports": [
+      "_rolldown-runtime-Dl_DZoUm.js",
+      "_simulation-DIPqEMS0.js",
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js",
+      "_init-DsjMk8dA.js",
+      "_ImageSource-DgxhwzF8.js",
+      "_Cache-eEtC4mB2.js",
+      "_colorToUniform-B7i6i7BR.js",
+      "_GraphicsContext-C9CmH0rQ.js",
+      "_Graphics-CapAqehn.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-browser/browserAll.mjs",
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs",
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs",
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs",
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs",
+      "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs"
+    ],
+    "assets": [
+      "assets/pathfinding-worker-D61pZzxw.js"
+    ]
+  },
+  "_getTexelRangeRects-Dp30XaBa.js": {
+    "file": "assets/getTexelRangeRects-Dp30XaBa.js",
+    "name": "getTexelRangeRects",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_colorToUniform-B7i6i7BR.js",
+      "_GCManagedHash-DJbpBLLO.js"
+    ]
+  },
+  "_getTextureBatchBindGroup-CqQTun1J.js": {
+    "file": "assets/getTextureBatchBindGroup-CqQTun1J.js",
+    "name": "getTextureBatchBindGroup",
+    "imports": [
+      "_Geometry-J2dnOqNL.js"
+    ]
+  },
+  "_init-CdAWC5vg.js": {
+    "file": "assets/init-CdAWC5vg.js",
+    "name": "init",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_canvasUtils-DZfMC95c.js",
+      "_CanvasPool-CZCv0-y9.js",
+      "_Filter-CzLmI2sf.js"
+    ]
+  },
+  "_init-DsjMk8dA.js": {
+    "file": "assets/init-DsjMk8dA.js",
+    "name": "init",
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js",
+      "_ImageSource-DgxhwzF8.js",
+      "_Cache-eEtC4mB2.js"
+    ]
+  },
+  "_rolldown-runtime-Dl_DZoUm.js": {
+    "file": "assets/rolldown-runtime-Dl_DZoUm.js",
+    "name": "rolldown-runtime"
+  },
+  "_scenario-simulation-CQcR6iOO.js": {
+    "file": "assets/scenario-simulation-CQcR6iOO.js",
+    "name": "scenario-simulation",
+    "imports": [
+      "_simulation-DIPqEMS0.js"
+    ]
+  },
+  "_simulation-DIPqEMS0.js": {
+    "file": "assets/simulation-DIPqEMS0.js",
+    "name": "simulation"
+  },
+  "benchmark.html": {
+    "file": "assets/benchmark-DgUdtNVm.js",
+    "name": "benchmark",
+    "src": "benchmark.html",
+    "isEntry": true,
+    "imports": [
+      "_simulation-DIPqEMS0.js",
+      "_game-renderer-Cl1mjryS.js"
+    ]
+  },
+  "gameplay-smoke.html": {
+    "file": "assets/gameplaySmoke-BwGP4hvy.js",
+    "name": "gameplaySmoke",
+    "src": "gameplay-smoke.html",
+    "isEntry": true,
+    "imports": [
+      "_simulation-DIPqEMS0.js",
+      "_scenario-simulation-CQcR6iOO.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/main-BbBbBe33.js",
+    "name": "main",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-Dl_DZoUm.js",
+      "_simulation-DIPqEMS0.js",
+      "_game-renderer-Cl1mjryS.js",
+      "_scenario-simulation-CQcR6iOO.js"
+    ],
+    "css": [
+      "assets/main-t2R1paeN.css"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-browser/browserAll.mjs": {
+    "file": "assets/browserAll-FVAs-8sH.js",
+    "name": "browserAll",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-browser/browserAll.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Filter-CzLmI2sf.js",
+      "_init-DsjMk8dA.js",
+      "_init-CdAWC5vg.js"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs": {
+    "file": "assets/webworkerAll-CKba4nt2.js",
+    "name": "webworkerAll",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_init-DsjMk8dA.js",
+      "_init-CdAWC5vg.js"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs": {
+    "file": "assets/CanvasRenderer-CKl-WVA5.js",
+    "name": "CanvasRenderer",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/canvas/CanvasRenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_RenderTargetSystem-Dp7egJpz.js",
+      "_canvasUtils-DZfMC95c.js",
+      "_Filter-CzLmI2sf.js",
+      "_GraphicsContext-C9CmH0rQ.js",
+      "_Graphics-CapAqehn.js",
+      "_colorToUniform-B7i6i7BR.js"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs": {
+    "file": "assets/WebGLRenderer-Dn-dUiYb.js",
+    "name": "WebGLRenderer",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_GCManagedHash-DJbpBLLO.js",
+      "_getTexelRangeRects-Dp30XaBa.js",
+      "_Filter-CzLmI2sf.js",
+      "_colorToUniform-B7i6i7BR.js",
+      "_RenderTargetSystem-Dp7egJpz.js"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs": {
+    "file": "assets/WebGPURenderer-D6E5tQ4F.js",
+    "name": "WebGPURenderer",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_GCManagedHash-DJbpBLLO.js",
+      "_getTexelRangeRects-Dp30XaBa.js",
+      "_getTextureBatchBindGroup-CqQTun1J.js",
+      "_Filter-CzLmI2sf.js",
+      "_colorToUniform-B7i6i7BR.js",
+      "_RenderTargetSystem-Dp7egJpz.js",
+      "_CanvasPool-CZCv0-y9.js"
+    ]
+  },
+  "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs": {
+    "file": "assets/BitmapFont-V1rTUIEW.js",
+    "name": "BitmapFont",
+    "src": "node_modules/.pnpm/pixi.js@8.23.0/node_modules/pixi.js/lib/scene/text-bitmap/BitmapFont.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Geometry-J2dnOqNL.js",
+      "_Cache-eEtC4mB2.js",
+      "_GraphicsContext-C9CmH0rQ.js",
+      "_CanvasPool-CZCv0-y9.js",
+      "_ImageSource-DgxhwzF8.js",
+      "_canvasUtils-DZfMC95c.js"
+    ]
+  },
+  "_worker_assets/pathfinding-worker-D61pZzxw.js": {
+    "src": "src/workers/pathfinding-worker.ts",
+    "file": "assets/pathfinding-worker-D61pZzxw.js",
+    "isWorkerEntry": true,
+    "name": "pathfinding-worker",
+    "isDynamicEntry": false,
+    "isWorker": true
+  }
+}
